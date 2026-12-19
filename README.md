@@ -1,3 +1,9 @@
+**Update 19th December 2026**
+With many thanks to Mark KD5RXT another release of the software has been made which overcomes the memory challenges of operating all functionality simultaneously on the ESP32-S2 Mini processor. With some code redesign and taking advantage of the latest board manager library from Espressif Systems the issues with the ESP21-S2 appear to be solved. I've been testing it now for the past two weeks and my ESP32-S2 Mini NTP clock has been operating with GPS derived data and WiFi based weather updates simultaneously and has not run into any of the problems previously witnessed with memory overruns. If you have an ESP21-S2 Mini processor in your NTP clock, I recommend updating to the lates software. I've placed a copy of this software in the software folder, but for the latest updates please check with Mark's Github site: https://github.com/mjculross/NTPclock-for-MWRS-CARC-REAST
+
+I have also produced a 6-page document to assist with the software upgrade process. This document "**Compiling and Uploading the NTP Clock Software**" can be found in the documents folder of this repository.
+
+
 **Update 15th November 2026**
 There continues to be improvements and development of the NTP Clock software, with Mark KD5RXT undertaking a significant amount of work to improve the software - which is now quite functionally rich. For the latest software which support both the ESP32-S2 Mini and th4e ESP32-S3 Mini please go to Mark's Github site for the latest code - his GitHub site can be found here: https://github.com/mjculross/NTPclock-for-MWRS-CARC-REAST 
 

@@ -1,3 +1,9 @@
+**Update 19th December 2026** 
+
+New document "Compiling and Uploading NTP Clock Software" to assist with uploading the latest NTP Clock software.
+
+
+
 **Update 26th July 2026 - New Software Manual for Version 4 software Uploaded**
 
 A copy of Mark Culross KD5RXT's software manual for the NTP Clock has been added to this repository. You should always check Marks repository for any futher updates to this manual and the Clock Software.

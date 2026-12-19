@@ -1,3 +1,9 @@
+**Update 19th December 2026**
+
+I have uploaded the latest NTP Clock Code which overcomes the memory challenge with the ESP32-S2 Mini Processor. Always check Mark's GitHub site to see if any further updates have been made.
+
+https://github.com/mjculross/NTPclock-for-MWRS-CARC-REAST
+
 **Update 15 November 2026**
 
 THE NTP Clock code is no longer stored here. The latest code can be downloaded from Mark KD5RXT's Github site along with the software documentation. This documentation includes instructions for compiling and uploading the code and should be read in full to ensure the code is correctly compiled for the desired processor and configuration. Be aware of the limitations associated with the ESP32-S2 Mini processor which are discussed in the Readme file for the main NTP-Clock branch in this repository. If compiling the latest code for the ESP32-S2 Mini more recent library updates seem to have consumed more of the ESP32-S2 Mini's RAM with potential problems so it is recommended that you compile Mark's latest software with the release level of the libraries shown in this repository if you plan to use the ESP32-S2 Mini processor. - My own ESP32-S2 Mini NTP Clock is running fine with the latest software when using these libraries.
